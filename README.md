@@ -40,7 +40,7 @@ To implement Canny Edge Detection using Python and OpenCV to identify and highli
 import cv2
 import matplotlib.pyplot as plt
 
-img = cv2.imread(r"E:\College\THIRD YEAR\5TH SEM\DIPT\chandru1.jpeg",cv2.IMREAD_GRAYSCALE)
+img = cv2.imread(r"C:\Users\admin\Downloads\PHOTO YOGESH 1.5 MB  (2).jpg",cv2.IMREAD_GRAYSCALE)
 
 blurred =cv2.GaussianBlur(img, (5,5),0)
 
